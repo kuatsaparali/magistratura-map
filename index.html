@@ -254,7 +254,7 @@ footer{padding:28px 0 48px;color:var(--mute);font-size:13px}
  <h2>План с декабря по сентябрь</h2>
  <ol class="steps" style="margin-top:20px">
   <li><span class="when">До 20 декабря</span><b>Базовый пакет документов на двоих</b><p>Официальный транскрипт на английском, справка об обучении на английском (Сымбат — заказать), CV для Сымбат, 2–3 рекомендательных письма, черновики мотивационных писем под AI и под CS.</p></li>
-  <li><span class="when">Декабрь–январь</span><b>IELTS Academic: Сымбат обязательно, Куату желательно</b><p>Цель 6.5. Весна поздно: Erasmus Mundus и Stipendium Hungaricum закрываются в январе. Без IELTS отпадают Германия, Франция и большая часть Erasmus Mundus.</p></li>
+  <li><span class="when">Декабрь–январь</span><b>IELTS Academic: обоим</b><p>Цель 6.5. Весна поздно: Erasmus Mundus и Stipendium Hungaricum закрываются в январе. Без IELTS отпадают Германия, Франция, Erasmus Mundus, а в Венгрии Сегед и BME (справку об обучении на английском от граждан Казахстана там не принимают). Без сертификата остаются ELTE и Дебрецен: там английский проверят на собеседовании.</p></li>
   <li><span class="when">Январь</span><b>Справки о доходах семьи для DSU</b><p>Доходы и имущество семьи за 2025 год, состав семьи; апостиль и перевод на итальянский. По ним в Италии считают ISEE parificato.</p></li>
   <li><span class="when">До ~15 января</span><b>Stipendium Hungaricum</b><p>Одна заявка, две программы. Куат: ELTE CS или BME. Сымбат: ELTE CS или Szeged. Плюс документы в казахстанскую организацию-отправитель.</p></li>
   <li><span class="when">Январь</span><b>Erasmus Mundus: EMAI, BDMA</b><p>Высокая конкуренция, но это полная стипендия ~€1 400 в месяц плюс оплата учёбы.</p></li>
@@ -326,30 +326,30 @@ const U=[
  money:'Gold €8 000 / Platinum €10 000 + освобождение от платы (по успеваемости). Без них платят по доходу, до ~€3 900 в год.',
  why:'С GPA ~3.0 шансы низкие. Подавать, только если останутся силы.',
  links:[['Программа','https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/computer-science-and-engineering'],['Стипендии','https://www.polimi.it/en/prospective-students/how-much-does-it-cost/scholarships']]},
-{id:'elte',city:'budapest',name:'ELTE: Eötvös Loránd University',country:'Венгрия',fund:'full',eng:'moi',k:'mid',s:'mid',
+{id:'elte',city:'budapest',name:'ELTE: Eötvös Loránd University',country:'Венгрия',fund:'full',eng:'check',k:'mid',s:'mid',
  progs:['MSc Computer Science (специализации Data Science / AI): обоим'],
- req:'Через Stipendium Hungaricum: онлайн-заявка, мотивационное письмо, транскрипт, затем вступительное собеседование в вузе. Английский: обычно принимают справку об обучении на английском.',
+ req:'Через Stipendium Hungaricum: онлайн-заявка, мотивационное письмо, транскрипт, затем вступительное собеседование в вузе. Английский: уровень B2. Сертификат «желателен, но не обязателен», принимают любой; без него уровень проверят на собеседовании. IELTS всё равно усилит заявку.',
  dl:'2027-01-15',est:true,dlt:'В цикле 2026/27 дедлайн был 15 января, 14:00 по Будапешту. Казахстанская организация-отправитель может требовать документы раньше.',
  money:'Stipendium Hungaricum: учёба бесплатно, ежемесячная стипендия, общежитие или пособие на жильё, медстраховка.',
  why:'Один из самых реальных вариантов с полной стипендией. Подходит паре: ELTE и BME в одном городе.',
  links:[['Stipendium Hungaricum','https://stipendiumhungaricum.hu/'],['Поиск программ','https://stipendiumhungaricum.hu/studyfinder/'],['ELTE и SH','https://elte.hu/en/stipendium-hungaricum']]},
-{id:'bme',city:'budapest',name:'BME: Budapest University of Technology',country:'Венгрия',fund:'full',eng:'moi',k:'mid',s:'mid',
+{id:'bme',city:'budapest',name:'BME: Budapest University of Technology',country:'Венгрия',fund:'full',eng:'cert',k:'mid',s:'mid',
  progs:['MSc Computer Engineering (специализация Data Science and AI): обоим'],
- req:'Через Stipendium Hungaricum. Для MSc принимают TOEFL iBT 80 / IELTS; при обучении на английском часто освобождают. Проверить на странице программы.',
+ req:'Через Stipendium Hungaricum. Для MSc нужен сертификат: TOEFL iBT 80 / IELTS. Освобождение по справке MOI не подтверждено, уточнить у вуза.',
  dl:'2027-01-15',est:true,dlt:'Тот же дедлайн Stipendium Hungaricum.',
  money:'Stipendium Hungaricum: учёба бесплатно, стипендия, жильё, страховка.',
  why:'Инженерный вуз, сильная ИИ-специализация. Можно выбрать как второй приоритет в заявке SH.',
  links:[['Stipendium Hungaricum','https://stipendiumhungaricum.hu/'],['Факультет VIK','https://www.vik.bme.hu/en/']]},
-{id:'szeged',city:'szeged',name:'University of Szeged',country:'Венгрия',fund:'full',eng:'moi',k:'high',s:'high',
+{id:'szeged',city:'szeged',name:'University of Szeged',country:'Венгрия',fund:'full',eng:'cert',k:'high',s:'high',
  progs:['MSc Computer Science (есть AI-курсы): обоим'],
- req:'Через Stipendium Hungaricum, конкуренция ниже, чем в Будапеште.',
+ req:'Через Stipendium Hungaricum, конкуренция ниже, чем в Будапеште. Нужен сертификат B2: IELTS от 5.5, TOEFL iBT 72, Cambridge FCE, TELC/ECL/LanguageCert B2. Duolingo не принимают. Справка MOI для Казахстана не освобождает. В прошлом цикле сертификат можно было догрузить до 1 августа.',
  dl:'2027-01-15',est:true,dlt:'Дедлайн Stipendium Hungaricum.',
  money:'Stipendium Hungaricum: полное покрытие.',
  why:'Хороший запасной вариант в той же заявке SH.',
  links:[['Программа','https://u-szeged.hu/english/graduate-programs/computer-science-msc'],['Stipendium Hungaricum','https://stipendiumhungaricum.hu/']]},
-{id:'debrecen',city:'debrecen',name:'University of Debrecen',country:'Венгрия',fund:'full',eng:'moi',k:'high',s:'high',
+{id:'debrecen',city:'debrecen',name:'University of Debrecen',country:'Венгрия',fund:'full',eng:'check',k:'high',s:'high',
  progs:['MSc Computer Science: обоим'],
- req:'Через Stipendium Hungaricum.',
+ req:'Через Stipendium Hungaricum. Английский B2 (IELTS 6.0 / TOEFL). Если сертификата нет, уровень проверяют на онлайн-собеседовании.',
  dl:'2027-01-15',est:true,dlt:'Дедлайн Stipendium Hungaricum.',
  money:'Stipendium Hungaricum: полное покрытие.',
  why:'Ещё один запасной вариант по SH.',
@@ -396,6 +396,7 @@ const GRANTS=[
  {t:'Стипендия МИД Италии для Казахстана',w:'Обоим',dl:null,txt:'Отдельный конкурс для граждан Казахстана и Кыргызстана через портал Study in Italy. Анонс на сайте посольства Италии в Астане, обычно весной.',u:'https://ambastana.esteri.it'},
  {t:'DSU: региональные стипендии Италии',w:'Обоим',dl:null,txt:'Главный источник денег в Италии. Даётся по доходу семьи, а не за оценки: деньги, общежитие, питание и сниженная плата. Заявку подают летом, после зачисления.',u:'https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/dsu-scholarship-university-of-pisa/'}
 ];
+
 const CHT=[['Szeged / Debrecen (Stipendium Hungaricum)','high','high','Конкуренция ниже, чем в Будапеште; профиль подходит'],
 ['ELTE / BME, Будапешт (SH)','mid','mid','Популярные вузы, квота на Казахстан ограничена'],
 ['Пиза: Computer Science','mid','mid','Смотрят, хватает ли курсов; GPA проходной'],
@@ -412,6 +413,7 @@ const CHT=[['Szeged / Debrecen (Stipendium Hungaricum)','high','high','Конк�
 ['Saarland: DS & AI','mid','low','Для Куата только с IELTS C1 и деньгами на жизнь'],
 ['EMAI / BDMA (Erasmus Mundus)','low','low','Сотни заявок на место'],
 ['Paris-Saclay, Polimi','low','low','Там нужен GPA от 3.5']];
+
 let who='both',fund='all',noI=false,onlyStar=false,sel=null,stars=new Set(),openAll=new Set();
 try{stars=new Set(JSON.parse(localStorage.getItem('stars')||'[]'))}catch(e){}
 const saveStars=()=>{try{localStorage.setItem('stars',JSON.stringify([...stars]))}catch(e){}};
