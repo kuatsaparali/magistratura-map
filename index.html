@@ -254,9 +254,9 @@ footer{padding:28px 0 48px;color:var(--mute);font-size:13px}
  <h2>План с декабря по сентябрь</h2>
  <ol class="steps" style="margin-top:20px">
   <li><span class="when">До 20 декабря</span><b>Базовый пакет документов на двоих</b><p>Официальный транскрипт на английском, справка об обучении на английском (Сымбат — заказать), CV для Сымбат, 2–3 рекомендательных письма, черновики мотивационных писем под AI и под CS.</p></li>
-  <li><span class="when">Декабрь–январь</span><b>IELTS Academic: обоим</b><p>Цель 6.5. Весна поздно: Erasmus Mundus и Stipendium Hungaricum закрываются в январе. Без IELTS отпадают Германия, Франция, Erasmus Mundus, а в Венгрии Сегед и BME (справку об обучении на английском от граждан Казахстана там не принимают). Без сертификата остаются ELTE и Дебрецен: там английский проверят на собеседовании.</p></li>
+  <li><span class="when">Декабрь–январь</span><b>IELTS Academic: обоим</b><p>Цель 6.5. Весна поздно: Erasmus Mundus и Stipendium Hungaricum закрываются в январе. Без IELTS отпадают Германия, Франция, Erasmus Mundus, а в Венгрии Сегед (справку об обучении на английском от граждан Казахстана там не принимают). BME AI Engineering принимает справку, ELTE и Дебрецен проверят английский на собеседовании.</p></li>
   <li><span class="when">Январь</span><b>Справки о доходах семьи для DSU</b><p>Доходы и имущество семьи за 2025 год, состав семьи; апостиль и перевод на итальянский. По ним в Италии считают ISEE parificato.</p></li>
-  <li><span class="when">До ~15 января</span><b>Stipendium Hungaricum</b><p>Одна заявка, две программы. Куат: ELTE CS или BME. Сымбат: ELTE CS или Szeged. Плюс документы в казахстанскую организацию-отправитель.</p></li>
+  <li><span class="when">До ~15 января</span><b>Stipendium Hungaricum</b><p>Одна заявка, две программы. Куат: BME AI Engineering, запасной Debrecen AI. Сымбат: ELTE CS, запасной Debrecen CS. Плюс документы в казахстанскую организацию-отправитель.</p></li>
   <li><span class="when">Январь</span><b>Erasmus Mundus: EMAI, BDMA</b><p>Высокая конкуренция, но это полная стипендия ~€1 400 в месяц плюс оплата учёбы.</p></li>
   <li><span class="when">Январь–март</span><b>Италия: Пиза, Тренто, Падуя, Болонья, Сапиенца</b><p>Подавать вдвоём в одни города: Пиза (Куат AI&amp;DE, Сымбат CS), Тренто (AIS / CS), Падуя (Computer Engineering).</p></li>
   <li><span class="when">До февраля</span><b>Сымбат: закрыть пробел по ML</b><p>Онлайн-курс по машинному обучению и один ML-проект на GitHub с понятным README.</p></li>
@@ -333,13 +333,13 @@ const U=[
  money:'Stipendium Hungaricum: учёба бесплатно, ежемесячная стипендия, общежитие или пособие на жильё, медстраховка.',
  why:'Один из самых реальных вариантов с полной стипендией. Подходит паре: ELTE и BME в одном городе.',
  links:[['Stipendium Hungaricum','https://stipendiumhungaricum.hu/'],['Поиск программ','https://stipendiumhungaricum.hu/studyfinder/'],['ELTE и SH','https://elte.hu/en/stipendium-hungaricum']]},
-{id:'bme',city:'budapest',name:'BME: Budapest University of Technology',country:'Венгрия',fund:'full',eng:'cert',k:'mid',s:'mid',
- progs:['MSc Computer Engineering (специализация Data Science and AI): обоим'],
- req:'Через Stipendium Hungaricum. Для MSc нужен сертификат: TOEFL iBT 80 / IELTS. Освобождение по справке MOI не подтверждено, уточнить у вуза.',
- dl:'2027-01-15',est:true,dlt:'Тот же дедлайн Stipendium Hungaricum.',
+{id:'bme',city:'budapest',name:'BME: Budapest University of Technology',country:'Венгрия',fund:'full',eng:'moi',k:'mid',s:'mid',
+ progs:['MSc Artificial Intelligence Engineering: Куату (1-й выбор в SH)','MSc Computer Engineering: Сымбат (по желанию)'],
+ req:'Через Stipendium Hungaricum. Английский B2: справку об обучении на английском (Medium of Instruction) принимают, по данным портала SH. Также IELTS от 5.5, TOEFL iBT 72, Duolingo 100, PTE 50, Cambridge FCE 160. Отбор: онлайн-тест по computer engineering и онлайн-собеседование: презентация мотивационного письма и вопросы по knowledge representation and reasoning, agent-based systems и основам ML. Мотивационное письмо обязательно. Документы загружаются на языке оригинала и на английском.',
+ dl:'2027-01-15',est:true,dlt:'Дедлайн Stipendium Hungaricum. Приём на 2027/28 ещё не открыт (на 8 декабря 2026 SH пишет «opening soon»); в прошлом цикле был 15 января.',
  money:'Stipendium Hungaricum: учёба бесплатно, стипендия, жильё, страховка.',
- why:'Инженерный вуз, сильная ИИ-специализация. Можно выбрать как второй приоритет в заявке SH.',
- links:[['Stipendium Hungaricum','https://stipendiumhungaricum.hu/'],['Факультет VIK','https://www.vik.bme.hu/en/']]},
+ why:'Сильнейший технический вуз Венгрии, отдельная магистратура по AI в Будапеште, IELTS не обязателен. Для Куата первый выбор в заявке SH.',
+ links:[['AI Engineering на портале SH','https://apply.stipendiumhungaricum.hu/courses/course/4607-msc-artificial-intelligence-engineering'],['Программа на сайте BME','https://xplore.bme.hu/programme/master-in-artificial-intelligence-msc-program/'],['Факультет VIK','https://www.vik.bme.hu/en/']]},
 {id:'szeged',city:'szeged',name:'University of Szeged',country:'Венгрия',fund:'full',eng:'cert',k:'high',s:'high',
  progs:['MSc Computer Science (есть AI-курсы): обоим'],
  req:'Через Stipendium Hungaricum, конкуренция ниже, чем в Будапеште. Нужен сертификат B2: IELTS от 5.5, TOEFL iBT 72, Cambridge FCE, TELC/ECL/LanguageCert B2. Duolingo не принимают. Справка MOI для Казахстана не освобождает. В прошлом цикле сертификат можно было догрузить до 1 августа.',
@@ -348,12 +348,12 @@ const U=[
  why:'Хороший запасной вариант в той же заявке SH.',
  links:[['Программа','https://u-szeged.hu/english/graduate-programs/computer-science-msc'],['Stipendium Hungaricum','https://stipendiumhungaricum.hu/']]},
 {id:'debrecen',city:'debrecen',name:'University of Debrecen',country:'Венгрия',fund:'full',eng:'check',k:'high',s:'high',
- progs:['MSc Computer Science: обоим'],
- req:'Через Stipendium Hungaricum. Английский B2 (IELTS 6.0 / TOEFL). Если сертификата нет, уровень проверяют на онлайн-собеседовании.',
+ progs:['MSc Artificial Intelligence (Engineering): Куату (2-й выбор в SH)','MSc Computer Science: Сымбат'],
+ req:'Через Stipendium Hungaricum. AI MSc: принимают с BSc in Computer Science без доп. кредитов. Английский B2; без сертификата проверяют на онлайн-собеседовании с профессором (мотивация, язык, знания по специальности). По SH на AI берут от 6 до 30 человек. Для стипендиатов SH подача бесплатная.',
  dl:'2027-01-15',est:true,dlt:'Дедлайн Stipendium Hungaricum.',
  money:'Stipendium Hungaricum: полное покрытие.',
- why:'Ещё один запасной вариант по SH.',
- links:[['Stipendium Hungaricum','https://stipendiumhungaricum.hu/studyfinder/']]},
+ why:'Надёжный запасной вариант: своя AI-магистратура, конкуренция ниже, чем в Будапеште.',
+ links:[['AI MSc в Study Finder','https://studyfinder.tpf.hu/programmes/1391/artificial-intelligence'],['AI MSc на сайте вуза','https://edu.unideb.hu/p/artificial-intelligence-msc']]},
 {id:'emai',city:'barcelona',name:'EMAI: Erasmus Mundus Joint Master in AI',country:'Испания + Италия, Нидерланды, Словения',fund:'full',eng:'cert',k:'low',s:'low',
  progs:['Совместная магистратура по AI (120 ECTS), учёба в двух странах'],
  req:'Транскрипт, CV, мотивационное письмо, рекомендации, видео, подтверждение английского. Координатор UPF Barcelona.',
