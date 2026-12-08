@@ -254,7 +254,7 @@ footer{padding:28px 0 48px;color:var(--mute);font-size:13px}
  <h2>План с декабря по сентябрь</h2>
  <ol class="steps" style="margin-top:20px">
   <li><span class="when">До 20 декабря</span><b>Базовый пакет документов на двоих</b><p>Официальный транскрипт на английском, справка об обучении на английском (Сымбат — заказать), CV для Сымбат, 2–3 рекомендательных письма, черновики мотивационных писем под AI и под CS.</p></li>
-  <li><span class="when">Декабрь–январь</span><b>IELTS Academic: обоим</b><p>Цель 6.5. Весна поздно: Erasmus Mundus и Stipendium Hungaricum закрываются в январе. Без IELTS отпадают Германия, Франция, Erasmus Mundus, а в Венгрии Сегед (справку об обучении на английском от граждан Казахстана там не принимают). BME AI Engineering принимает справку, ELTE и Дебрецен проверят английский на собеседовании.</p></li>
+  <li><span class="when">Декабрь–январь</span><b>IELTS Academic: обоим</b><p>Цель 6.5. Весна поздно: Erasmus Mundus и Stipendium Hungaricum закрываются в январе. Без IELTS отпадают Германия, Франция, Erasmus Mundus, Сапиенца, а в Венгрии Сегед (справку об обучении на английском от граждан Казахстана там не принимают). BME AI Engineering принимает справку, ELTE и Дебрецен проверят английский на собеседовании.</p></li>
   <li><span class="when">Январь</span><b>Справки о доходах семьи для DSU</b><p>Доходы и имущество семьи за 2025 год, состав семьи; апостиль и перевод на итальянский. По ним в Италии считают ISEE parificato.</p></li>
   <li><span class="when">До ~15 января</span><b>Stipendium Hungaricum</b><p>Одна заявка, две программы. Куат: BME AI Engineering, запасной Debrecen AI. Сымбат: ELTE CS, запасной Debrecen CS. Плюс документы в казахстанскую организацию-отправитель.</p></li>
   <li><span class="when">Январь</span><b>Erasmus Mundus: EMAI, BDMA</b><p>Высокая конкуренция, но это полная стипендия ~€1 400 в месяц плюс оплата учёбы.</p></li>
@@ -312,13 +312,13 @@ const U=[
  money:'Плата по доходу; стипендия ER.GO (Эмилия-Романья) по доходу.',
  why:'Одна из самых известных AI-магистратур в Италии. Сымбат без ML-курса сюда сложно.',
  links:[['Программа','https://www.unibo.it/en/study/second-cycle-degree/programme/2026/6700'],['Admission','https://corsi.unibo.it/2cycle/artificial-intelligence/admission']]},
-{id:'sapienza',city:'roma',name:'Sapienza Università di Roma',country:'Италия',fund:'need',eng:'check',k:'mid',s:'mid',
+{id:'sapienza',city:'roma',name:'Sapienza Università di Roma',country:'Италия',fund:'need',eng:'cert',k:'mid',s:'mid',
  progs:['MSc Artificial Intelligence and Robotics: Куату','MSc Engineering in Computer Science: обоим','MSc Data Science: обоим'],
- req:'Трёхлетний бакалавриат, английский не ниже B2, проверка академической подготовки. Для визы нужно письмо о предварительном зачислении через платформу предотбора.',
+ req:'Трёхлетний бакалавриат, английский B2 только по сертификату: IELTS Academic, TOEFL iBT (можно домашние версии), FCE/CAE/CPE, PTE. Duolingo не принимают. Справка об обучении на английском освобождает только выпускников из Великобритании, США, Канады, Ирландии, Австралии и Новой Зеландии, Казахстана в списке нет. Проходной балл зависит от программы (Academic Requirements в разделе Downloads). Проверка академической подготовки. Для визы нужно письмо о предварительном зачислении через платформу предотбора.',
  dl:'2027-01-14',est:true,dlt:'Предотбор идёт несколькими окнами осенью и зимой, часть уже прошла. Проверить срочно.',
  money:'Плата по доходу; стипендия DiSCo Lazio по доходу.',
  why:'Рим, много программ. Подать стоит, пока открыто окно предотбора.',
- links:[['Приём иностранцев','https://www.uniroma1.it/en/admissions']]},
+ links:[['Приём иностранцев','https://www.uniroma1.it/en/admissions'],['Требования к английскому (PDF)','https://www.uniroma1.it/sites/default/files/field_file_allegati/language_requirements_sapienza_2026.pdf']]},
 {id:'polimi',city:'milano',name:'Politecnico di Milano',country:'Италия',fund:'need',eng:'cert',k:'low',s:'low',
  progs:['MSc Computer Science and Engineering'],
  req:'Сильный GPA и профильная математика, сертификат английского.',
@@ -407,7 +407,7 @@ const CHT=[['Szeged / Debrecen (Stipendium Hungaricum)','high','high','Конк�
 ['Падуя: Computer Engineering','mid','mid','Нормальный проходной уровень'],
 ['Падуя: стипендия Excellence','low','low','Дают за оценки; GPA ~3.0–3.2 слабоват'],
 ['Болонья: AI','mid','low','Сымбат мешает отсутствие ML'],
-['Sapienza, Рим','mid','mid','Только если ещё открыто окно предотбора'],
+['Sapienza, Рим','mid','mid','Только с IELTS/TOEFL и если ещё открыто окно предотбора'],
 ['Türkiye Bursları','mid','mid','Общий конкурс по стране, есть собеседование'],
 ['Болашак','mid','mid','Порог GPA 3.0, нужен оффер из списка вузов'],
 ['Saarland: DS & AI','mid','low','Для Куата только с IELTS C1 и деньгами на жизнь'],
